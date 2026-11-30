@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lazy Leaf | Pure Vegetarian Café on Rajpur Road, Dehradun</title>
+    <meta name="description" content="The Lazy Leaf is a cozy, modern, pure vegetarian café on Rajpur Road, Dehradun offering delicious food, coffee, and a relaxing aesthetic vibe.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/jpeg" href="lazyleafImages/lazyleaflogo.jpg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">
+                <img src="lazyleafImages/lazyleaflogo.jpg" alt="The Lazy Leaf Logo" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+                <a href="#order" class="btn btn-primary btn-sm">Order Online</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Fixed Canvas Background -->
+    <div class="canvas-container">
+        <canvas id="hero-canvas"></canvas>
+        <div class="canvas-overlay"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text-wrapper fade-up">
+                <span class="badge">Pure Vegetarian</span>
+                <h1 class="hero-title">Escape to <br><span class="highlight">The Lazy Leaf</span></h1>
+                <p class="hero-subtitle">A cozy, nature-inspired café offering soulful food, artisan coffee, and a perfect atmosphere for relaxing, studying, or socializing on Rajpur Road, Dehradun.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#experience" class="btn btn-secondary glass">View Café</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trust Signals / Highlights -->
+        <div class="trust-signals container glass-panel fade-up">
+            <div class="signal">
+                <i class="fa-solid fa-star text-gold"></i>
+                <div>
+                    <strong>4.5★ Rating</strong>
+                    <span>500+ Local Reviews</span>
+                </div>
+            </div>
+            <div class="signal">
+                <i class="fa-solid fa-location-dot text-green"></i>
+                <div>
+                    <strong>Rajpur Road</strong>
+                    <span>Dehradun</span>
+                </div>
+            </div>
+            <div class="signal">
+                <i class="fa-solid fa-leaf text-green"></i>
+                <div>
+                    <strong>100% Pure Veg</strong>
+                    <span>Since 2023</span>
+                </div>
+            </div>
+            <div class="signal">
+                <i class="fa-solid fa-wallet text-gold"></i>
+                <div>
+                    <strong>₹200–₹400 / Person</strong>
+                    <span>Value for money</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (Categorized) -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="title">Our Offerings</h2>
+                <p class="subtitle">Comfort food, classic beverages, and chef's specials curated for every craving.</p>
+            </div>
+            
+            <div class="menu-filters fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="breakfast">Breakfast & Brunch</button>
+                <button class="filter-btn" data-filter="coffee">Coffee & Beverages</button>
+                <button class="filter-btn" data-filter="shakes">Shakes & Coolers</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+                <button class="filter-btn" data-filter="italian">Italian Vibes</button>
+                <button class="filter-btn" data-filter="asian">Asian Bowls</button>
+                <button class="filter-btn" data-filter="indian">Indian Classics</button>
+                <button class="filter-btn" data-filter="desserts">Desserts & Bakery</button>
+                <button class="filter-btn" data-filter="special">Specials</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Breakfast & Brunch -->
+                <div class="menu-category" data-category="breakfast">
+                    <h3 class="category-title"><i class="fa-solid fa-sun"></i> Breakfast & All-Day Brunch</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Avocado & Herb Toasts</h4>
+                                <p>Sourdough Avocado Smash, Chilli Cheese Toast, Herb Paneer Melt</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Fluffy Pancakes & Waffles</h4>
+                                <p>Maple Butter Pancakes, Belgian Chocolate Waffle, Berry Stack</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Smoothie & Granola Bowls</h4>
+                                <p>Roasted Almond Granola, Chia Berry Parfait, Honey Oat Bowl</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Croissants & Stuffed Bagels</h4>
+                                <p>Flaky Butter Croissant, Herb Cream Cheese Bagel</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Coffee & Beverages -->
+                <div class="menu-category" data-category="coffee">
+                    <h3 class="category-title"><i class="fa-solid fa-mug-hot"></i> Coffee & Café Beverages</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Hot & Iced Coffee</h4>
+                                <p>Espresso, Cappuccino, Americano, Flat White, Latte</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Cold Brews & Pour-Overs</h4>
+                                <p>18-Hour Cold Brew, Vietnamese Iced Coffee, Cinnamon Oat Latte</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Specialty Frappes</h4>
+                                <p>Salted Caramel, Roasted Hazelnut, Dark Mocha</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Artisan Teas & Hot Chocolate</h4>
+                                <p>Masala Chai, Matcha Latte, Spiced Belgian Hot Chocolate</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Shakes & Coolers -->
+                <div class="menu-category" data-category="shakes">
+                    <h3 class="category-title"><i class="fa-solid fa-martini-glass"></i> Shakes, Mocktails & Coolers</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Thick Milkshakes</h4>
+                                <p>Oreo Crunch, KitKat, Belgian Chocolate, Lotus Biscoff</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Mojito-Style Mocktails</h4>
+                                <p>Classic Virgin Mojito, Blue Lagoon, Green Apple Fizz</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Fruit Coolers & Iced Teas</h4>
+                                <p>Peach Iced Tea, Lemon Mint, Wild Berry Infusions</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Fresh Smoothies & Slushes</h4>
+                                <p>Mango Mint Smoothie, Strawberry Blast, Watermelon Cooler</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Snacks -->
+                <div class="menu-category" data-category="snacks">
+                    <h3 class="category-title"><i class="fa-solid fa-plate-wheat"></i> Café Snacks & Small Plates</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Loaded Fries & Nachos</h4>
+                                <p>Peri-Peri Cheese Fries, Jalapeño Salsa Nachos</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Garlic Breads & Starters</h4>
+                                <p>Pull-Apart Cheese Garlic Bread, Crispy Honey Corn</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Steamed & Fried Momos</h4>
+                                <p>Classic Veg, Tandoori Paneer, Crispy Kurkure Momos</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Bruschetta & Crostini</h4>
+                                <p>Tomato Basil Bruschetta, Mushroom & Herb Garlic Melts</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Italian -->
+                <div class="menu-category" data-category="italian">
+                    <h3 class="category-title"><i class="fa-solid fa-pizza-slice"></i> Italian & Café Classics</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Artisan Pizzas</h4>
+                                <p>Classic Margherita, Farmhouse Harvest, Smoked Paneer Tikka</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Signature Pasta Dishes</h4>
+                                <p>Penne Arrabbiata, Creamy Alfredo, Pink Mixed Sauce, Basil Pesto</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Gourmet Sandwiches & Burgers</h4>
+                                <p>Triple-Decker Club Grill, Crispy Herb Patty Burger</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Baked Lasagna & Risotto</h4>
+                                <p>Layered Veg Lasagna, Creamy Parmesan Mushroom Risotto</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Asian -->
+                <div class="menu-category" data-category="asian">
+                    <h3 class="category-title"><i class="fa-solid fa-bowl-rice"></i> Asian & Indo-Chinese</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Wok-Tossed Noodles</h4>
+                                <p>Veg Hakka, Burnt Chilli Garlic, Pan-Fried Schezwan</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Fried Rice & Manchurian Bowls</h4>
+                                <p>Veg Manchurian Gravy Combo, Triple Schezwan Rice</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Crispy Chilli Starters</h4>
+                                <p>Honey Chilli Potato, Crispy Chilli Paneer, Veg Spring Rolls</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Thai Curry & Ramen Bowls</h4>
+                                <p>Aromatic Thai Green Curry, Spicy Miso Veg Ramen</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Indian -->
+                <div class="menu-category" data-category="indian">
+                    <h3 class="category-title"><i class="fa-solid fa-utensils"></i> Indian Classics & Chaat</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>South Indian Comfort</h4>
+                                <p>Crispy Masala Dosa, Onion Uttapam, Steamed Idli Sambhar</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Parathas & North Indian</h4>
+                                <p>Stuffed Aloo & Paneer Parathas, Dal Makhani Thali</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Street-Style Chaat & Pav Bhaji</h4>
+                                <p>Butter Pav Bhaji, Dahi Papdi Chaat, Crispy Aloo Tikki</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Kulhad Chai & Snack Platters</h4>
+                                <p>Punjabi Samosa Platter, Bun Maska, Adrak Kulhad Chai</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Desserts & Bakery -->
+                <div class="menu-category" data-category="desserts">
+                    <h3 class="category-title"><i class="fa-solid fa-cake-candles"></i> Desserts & Eggless Bakery</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Sizzling Brownies & Sundaes</h4>
+                                <p>Hot Walnut Brownie with Vanilla Bean Scoop, Chocolate Fudge</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Artisan Eggless Cheesecakes</h4>
+                                <p>Lotus Biscoff, Baked Blueberry, Choco-Hazelnut Slice</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Tarts, Muffins & Tiramisu</h4>
+                                <p>Classic Espresso Tiramisu, Double Choc Muffin, Dark Tart</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Affogato & Gelato Cups</h4>
+                                <p>Hot Espresso Affogato, Belgian Dark Chocolate, Salted Caramel</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Specials -->
+                <div class="menu-category" data-category="special">
+                    <h3 class="category-title"><i class="fa-solid fa-star"></i> Chef's Specials</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Lazy Leaf Signature Combos</h4>
+                                <p>Curated café platters paired with signature iced beverages</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Dehradun Evening Sizzler</h4>
+                                <p>Herb-grilled cottage cheese sizzler with garlic mash & veggies</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Baked Mac & Cheese Skillet</h4>
+                                <p>Truffle-infused four-cheese macaroni with toasted herb crust</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="menu-item-info">
+                                <h4>Seasonal Craft Coolers</h4>
+                                <p>House-crafted botanical mocktails and signature cold brews</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Atmosphere Section -->
+    <section id="experience" class="experience-section section-padding">
+        <div class="experience-bg-slider">
+            <div class="slide" style="background-image: url('lazyleafImages/lazyleafcafe1.webp');"></div>
+            <div class="slide" style="background-image: url('lazyleafImages/lazyleafcafe2.webp');"></div>
+            <div class="slide" style="background-image: url('lazyleafImages/lazyleafcafe3.webp');"></div>
+        </div>
+        <div class="experience-content">
+            <div class="container text-center fade-up">
+            <h2 class="title">The Lazy Leaf Experience</h2>
+            <p class="subtitle">More than just food—a place to unwind, work, and connect.</p>
+        </div>
+        
+        <div class="feature-grid container">
+            <div class="feature-card glass-panel fade-up">
+                <div class="icon-wrap"><i class="fa-solid fa-couch"></i></div>
+                <h3>Cozy Indoor Seating</h3>
+                <p>Air-conditioned comfort with decorative, nature-inspired interiors.</p>
+            </div>
+            <div class="feature-card glass-panel fade-up delay-1">
+                <div class="icon-wrap"><i class="fa-solid fa-sun"></i></div>
+                <h3>Rooftop & Terrace</h3>
+                <p>Beautiful outdoor seating for pleasant evenings and starlit dinners.</p>
+            </div>
+            <div class="feature-card glass-panel fade-up delay-2">
+                <div class="icon-wrap"><i class="fa-solid fa-seedling"></i></div>
+                <h3>Plant-Filled Décor</h3>
+                <p>Surrounded by greenery and warm ambient lighting for a photo-friendly aesthetic.</p>
+            </div>
+            <div class="feature-card glass-panel fade-up delay-3">
+                <div class="icon-wrap"><i class="fa-solid fa-people-group"></i></div>
+                <h3>Perfect For...</h3>
+                <p>Casual hangouts, study/work sessions, small gatherings, and relaxed dining.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand fade-up">
+                <h2><i class="fa-solid fa-leaf"></i> The Lazy Leaf</h2>
+                <p>Your sanctuary for vegetarian comfort food, premium coffee, and great conversations.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/thelazyleafkota" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send/?phone=918619123182" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-contact fade-up delay-1">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Rajpur Road, Dehradun</li>
+                    <li><i class="fa-solid fa-phone"></i> <span><a href="tel:+918619123182">+91 86191 23182</a> / <a href="tel:+917733076060">+91 77330 76060</a></span></li>
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:thelazyleaf@gmail.com">thelazyleaf@gmail.com</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-hours fade-up delay-2" id="order">
+                <h3>Opening Hours</h3>
+                <ul>
+                    <li><strong>Daily:</strong> 11:00 AM – 11:00 PM</li>
+                    <li><span class="badge badge-light">Breakfast</span> 8:00 AM – 11:00 AM</li>
+                </ul>
+                <div class="mt-4" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="https://www.swiggy.com/city/kota/the-lazy-leaf-talwandi-talwandi-rest918061" target="_blank" rel="noopener noreferrer" class="btn btn-outline text-white"><i class="fa-solid fa-motorcycle"></i> Order on Swiggy</a>
+                    <a href="https://www.zomato.com/kota/the-lazy-leaf-talwandi" target="_blank" rel="noopener noreferrer" class="btn btn-outline text-white"><i class="fa-solid fa-motorcycle"></i> Order on Zomato</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Lazy Leaf Café, Dehradun. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
